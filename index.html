@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serene | Premium Everyday Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Serene home">
+      <span class="brand-mark">S</span>
+      <span>Serene</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="products.html">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Dark</button>
+      <a class="icon-link" href="profile.html" aria-label="Profile">Account</a>
+      <a class="bag-link" href="cart.html" aria-label="Cart">Bag <span data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Spring essentials</p>
+        <h1>Quiet pieces for warmer days.</h1>
+        <p>Refined cotton layers, softened silhouettes, and everyday textures made to move through your week.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="products.html">Shop collection</a>
+          <a class="btn secondary" href="#featured">View highlights</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Editorial product layout">
+        <div class="product-tile large">
+          <img src="assets/images/wide-leg-trouser.svg" alt="Minimal layered outfit">
+        </div>
+        <div class="product-tile small top">
+          <img src="assets/images/linen-overshirt.svg" alt="Neutral jacket detail">
+        </div>
+        <div class="product-tile small bottom">
+          <img src="assets/images/cotton-shell.svg" alt="Cotton knit texture">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="section-heading">
+        <p class="eyebrow">Selected arrivals</p>
+        <h2>Built from the wardrobe out.</h2>
+        <a href="products.html">Shop all</a>
+      </div>
+      <div class="product-grid compact" data-featured-products></div>
+    </section>
+
+    <section class="split-section" id="collections">
+      <div>
+        <p class="eyebrow">The edit</p>
+        <h2>Minimal clothing with practical rhythm.</h2>
+      </div>
+      <div class="collection-list">
+        <a href="products.html?category=Outerwear">Outerwear <span>Structured layers</span></a>
+        <a href="products.html?category=Tops">Tops <span>Soft cotton staples</span></a>
+        <a href="products.html?category=Bottoms">Bottoms <span>Tailored daily fits</span></a>
+      </div>
+    </section>
+
+    <section class="journal-band" id="journal">
+      <div>
+        <p class="eyebrow">Material notes</p>
+        <h2>Hanken Grotesk, soft neutrals, and a clean grid preserve the calm look of the Stitch concept.</h2>
+      </div>
+      <a class="btn secondary" href="products.html">Explore products</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Serene</p>
+    <nav aria-label="Footer navigation">
+      <a href="products.html">Shop</a>
+      <a href="login.html">Login</a>
+      <a href="cart.html">Bag</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

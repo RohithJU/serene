@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | Serene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>Serene</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="products.html">Shop</a>
+      <a class="active" href="profile.html">Profile</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Dark</button>
+      <a class="bag-link" href="cart.html">Bag <span data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main class="profile-page">
+    <section class="page-heading">
+      <p class="eyebrow">Account</p>
+      <h1>Your Serene profile.</h1>
+    </section>
+    <section class="profile-grid">
+      <form class="profile-card" data-profile-form>
+        <h2>Details</h2>
+        <label>Name<input name="name" type="text" placeholder="Your name"></label>
+        <label>Email<input name="email" type="email" placeholder="you@example.com"></label>
+        <label>Preferred size
+          <select name="size">
+            <option>XS</option>
+            <option>S</option>
+            <option selected>M</option>
+            <option>L</option>
+            <option>XL</option>
+          </select>
+        </label>
+        <button class="btn primary" type="submit">Save profile</button>
+        <p class="form-message" data-profile-message></p>
+      </form>
+      <article class="profile-card">
+        <h2>Orders</h2>
+        <div class="order-line"><span>SRN-1024</span><strong>Preparing</strong></div>
+        <div class="order-line"><span>SRN-0988</span><strong>Delivered</strong></div>
+      </article>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

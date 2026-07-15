@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Serene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>Serene</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a class="active" href="products.html">Shop</a>
+      <a href="index.html#collections">Collections</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Dark</button>
+      <a class="bag-link" href="cart.html">Bag <span data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop-hero">
+      <p class="eyebrow">Serene shop</p>
+      <h1>Premium essentials without visual noise.</h1>
+    </section>
+
+    <section class="shop-layout">
+      <aside class="filters" aria-label="Product filters">
+        <h2>Filter</h2>
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Outerwear">Outerwear</button>
+        <button class="filter-btn" data-category="Tops">Tops</button>
+        <button class="filter-btn" data-category="Bottoms">Bottoms</button>
+        <button class="filter-btn" data-category="Accessories">Accessories</button>
+      </aside>
+      <div>
+        <div class="shop-toolbar">
+          <p data-product-count>0 pieces</p>
+          <select data-sort aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price low to high</option>
+            <option value="high">Price high to low</option>
+          </select>
+        </div>
+        <div class="product-grid" data-products-grid></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Serene</p>
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Bag</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

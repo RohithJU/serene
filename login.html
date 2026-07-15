@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Serene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/login.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="auth-body">
+  <main class="auth-shell">
+    <section class="auth-panel">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">S</span>
+        <span>Serene</span>
+      </a>
+      <button class="theme-toggle auth-theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Dark</button>
+      <div>
+        <p class="eyebrow">Account</p>
+        <h1>Welcome back.</h1>
+        <p class="muted">Sign in to keep your bag, saved pieces, and profile details in sync.</p>
+      </div>
+      <form class="auth-form" data-login-form>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="Minimum 6 characters" minlength="6" required>
+        </label>
+        <button class="btn primary full" type="submit">Sign in</button>
+        <p class="form-message" data-login-message></p>
+      </form>
+      <p class="small-copy">Demo mode saves the account locally in this browser.</p>
+    </section>
+    <section class="auth-image" aria-label="Serene campaign image">
+      <img src="assets/images/campaign.svg" alt="Neutral clothing on model">
+    </section>
+  </main>
+  <script src="js/main.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

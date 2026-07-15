@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bag | Serene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>Serene</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="products.html">Shop</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">Dark</button>
+      <a class="bag-link active" href="cart.html">Bag <span data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main class="cart-page">
+    <section class="page-heading">
+      <p class="eyebrow">Shopping bag</p>
+      <h1>Your selected pieces.</h1>
+    </section>
+    <section class="cart-layout">
+      <div class="cart-items" data-cart-items></div>
+      <aside class="summary-card">
+        <h2>Summary</h2>
+        <div class="summary-row"><span>Subtotal</span><strong data-cart-subtotal>$0</strong></div>
+        <div class="summary-row"><span>Shipping</span><span>Complimentary</span></div>
+        <div class="summary-total"><span>Total</span><strong data-cart-total>$0</strong></div>
+        <button class="btn primary full" data-checkout>Checkout</button>
+        <p class="small-copy">Checkout is a static demo action.</p>
+      </aside>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
